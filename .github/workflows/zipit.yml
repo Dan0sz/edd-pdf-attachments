@@ -12,11 +12,6 @@ jobs:
     steps:
       - uses: actions/checkout@v2
 
-      - name: Install composer dependencies
-        uses: php-actions/composer@v2
-        with:
-          dev: no
-
       - name: Generate plugin artifact
         run: |
           mkdir -p release/edd-pdf-attachments
